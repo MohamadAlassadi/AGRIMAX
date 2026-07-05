@@ -1,7 +1,6 @@
-function App() {
-  return (
-    <h1>Agrimax Website</h1>
-  );
-}
+// src/App.jsx
+import AppRoutes from './routes/AppRoutes';
 
-export default App;
+export default function App() {
+  return <AppRoutes />;
+}

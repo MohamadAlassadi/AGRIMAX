@@ -9,7 +9,7 @@ import "./styles/variables.css";
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     
-    <BrowserRouter basename="/agrimax">
+    <BrowserRouter basename="/agrimax/">
       <App />
     </BrowserRouter>
   </React.StrictMode>
